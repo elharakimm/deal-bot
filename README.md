@@ -3,6 +3,10 @@
 > A Telegram bot that watches your Steam wishlist and pings you when a game is
 > free, hits a **new all-time low**, or drops below your discount threshold.
 
+:robot: **Try it:** [@elharakimm_bot](https://t.me/elharakimm_bot) on Telegram
+
+:rocket: **Landing page:** [deal-bot-irgy97s6gvudrdl29xd8ty.streamlit.app](https://deal-bot-irgy97s6gvudrdl29xd8ty.streamlit.app/)
+
 Built on the same public APIs as the [game-deals](../game-deals) project:
 
 - Steam prices: `https://store.steampowered.com/api/appdetails`
