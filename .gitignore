@@ -1,0 +1,16 @@
+# Secrets
+config.json
+
+# Local data
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Windows / editor
+Thumbs.db
+.vscode/
+.idea/
